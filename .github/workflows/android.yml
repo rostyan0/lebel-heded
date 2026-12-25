@@ -35,7 +35,7 @@ jobs:
       - name: Checkout shared source dependency
         run: |
           git clone --quiet https://github.com/Coolcord/C_Common_Code.git ../C_Common_Code
-          git -C ../C_Common_Code checkout --quiet 628bd141276f78e76b127692a255246edf31c8d8
+          git -C ../C_Common_Code checkout --quiet 9ea3b6b8cd392d8b2f7b8d9552cff48a1cedd9e1
 
       - name: Configure & Build with CMake
         run: |
