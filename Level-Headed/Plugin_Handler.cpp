@@ -8,6 +8,8 @@
 #include <QDir>
 #include <QTextStream>
 #include <QApplication>
+#include <QList>
+#include <QPair>
 #include <QMessageBox>
 #include <assert.h>
 
@@ -41,6 +43,33 @@ bool Plugin_Handler::Create_Directories() {
             return false;
         }
     }
+
+    #ifdef Q_OS_ANDROID
+    const QList<QPair<QString, QString>> bundledPlugins = {
+        {QStringLiteral("SMB1_Compliance_Generator.so"), Common_Strings::STRING_PLUGINS + "/Generators/SMB1_Compliance_Generator.so"},
+        {QStringLiteral("SMB1_Compliance_To_SMB1.so"), Common_Strings::STRING_PLUGINS + "/Interpreters/SMB1_Compliance_To_SMB1.so"},
+        {QStringLiteral("SMB1_Writer.so"), Common_Strings::STRING_PLUGINS + "/Writers/SMB1_Writer.so"},
+        {QStringLiteral("Hexagon.so"), Common_Strings::STRING_PLUGINS + "/Hexagon.so"},
+        {QStringLiteral("Sequential_Archive.so"), Common_Strings::STRING_PLUGINS + "/Sequential_Archive.so"}
+    };
+    for (const auto &plugin : bundledPlugins) {
+        const QString source = QApplication::applicationDirPath() + "/" + plugin.first;
+        const QString destination = applicationDirectory + "/" + plugin.second;
+        if (!QFile::exists(source)) {
+            QMessageBox::critical(this->widget, Common_Strings::STRING_LEVEL_HEADED,
+                                  "The Android package is missing " + plugin.first + ".");
+            return false;
+        }
+        if (QFile::exists(destination) && !QFile::remove(destination)) {
+            this->Show_Read_Write_Error();
+            return false;
+        }
+        if (!QFile::copy(source, destination)) {
+            this->Show_Read_Write_Error();
+            return false;
+        }
+    }
+    #endif
 
     return true;
 }

@@ -64,9 +64,30 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
 )
 
 if(ANDROID)
+    add_subdirectory(../SMB1/SMB1_Compliance_Generator plugins/SMB1_Compliance_Generator)
+    add_subdirectory(../SMB1/SMB1_Compliance_To_SMB1 plugins/SMB1_Compliance_To_SMB1)
+    add_subdirectory(../SMB1/SMB1_Writer plugins/SMB1_Writer)
+    add_subdirectory(AndroidPlugins plugins/AndroidPlugins)
+
+    foreach(plugin_target IN ITEMS
+            SMB1_Compliance_Generator
+            SMB1_Compliance_To_SMB1
+            SMB1_Writer
+            Hexagon
+            Sequential_Archive)
+        set_target_properties(${plugin_target} PROPERTIES
+            PREFIX ""
+            OUTPUT_NAME "${plugin_target}"
+            SUFFIX ".so"
+        )
+        add_dependencies(${PROJECT_NAME} ${plugin_target})
+    endforeach()
+
     set_target_properties(${PROJECT_NAME} PROPERTIES
         QT_ANDROID_MIN_SDK_VERSION 21
         QT_ANDROID_TARGET_SDK_VERSION 31
+        QT_ANDROID_EXTRA_LIBS
+            "$<TARGET_FILE:SMB1_Compliance_Generator>;$<TARGET_FILE:SMB1_Compliance_To_SMB1>;$<TARGET_FILE:SMB1_Writer>;$<TARGET_FILE:Hexagon>;$<TARGET_FILE:Sequential_Archive>"
     )
 endif()
 
