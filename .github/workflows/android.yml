@@ -44,8 +44,7 @@ jobs:
             -DANDROID_ABI=arm64-v8a \
             -DANDROID_PLATFORM=android-21 \
             -DCMAKE_BUILD_TYPE=Release
-          cmake --build . --parallel
-          cmake --build . --target Level-Headed_prepare_apk_dir
+          cmake --build . --target Level-Headed_prepare_apk_dir --parallel
           QT_HOST_PATH="$(sed -n 's/^QT_HOST_PATH:PATH=//p' CMakeCache.txt)"
           "$QT_HOST_PATH/libexec/androiddeployqt" \
             --input android-Level-Headed-deployment-settings.json \
