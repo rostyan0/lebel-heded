@@ -78,7 +78,7 @@ void Main_Window::Enable_Buttons() {
     this->ui->btnGenerateGame->setEnabled(true);
     QString fileLocation = this->pluginHandler->Get_Interpreter_Name(this->ui->comboBaseGame->currentText(),
                                                                           this->ui->comboLevelGenerator->currentText());
-    fileLocation = QApplication::applicationDirPath() + "/" + Common_Strings::STRING_PLUGINS + "/" +
+    fileLocation = Common_Strings::Application_Data_Directory() + "/" + Common_Strings::STRING_PLUGINS + "/" +
                          Common_Strings::STRING_INTERPRETERS + "/" + fileLocation; //set the full path
     QFile interpreter(fileLocation);
     if (fileLocation.isEmpty() || !interpreter.exists()) {
@@ -181,7 +181,7 @@ bool Main_Window::Load_Interpreter(const QString &fileLocation) {
     if (!validPlugin) return false;
     this->interpreterPlugin = qobject_cast<Interpreter_Interface*>(validPlugin);
     if (!this->interpreterPlugin) return false;
-    this->interpreterPlugin->Startup(this, QApplication::applicationDirPath(), QStringList());
+    this->interpreterPlugin->Startup(this, Common_Strings::Application_Data_Directory(), QStringList());
     return true;
 }
 
