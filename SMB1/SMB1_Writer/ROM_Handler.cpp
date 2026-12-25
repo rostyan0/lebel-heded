@@ -19,7 +19,7 @@
 #ifdef Q_OS_ANDROID
 #include <QJniEnvironment>
 #include <QJniObject>
-#include <QNativeInterface>
+#include <QtCore/qnativeinterface.h>
 
 static bool Copy_Content_Uri_To_Temporary_File(const QString &uriString, QTemporaryFile &destination) {
     if (!destination.open()) return false;
