@@ -46,7 +46,7 @@ jobs:
             -DCMAKE_BUILD_TYPE=Release
           cmake --build . --target Level-Headed_prepare_apk_dir --parallel
           QT_HOST_PATH="$(sed -n 's/^QT_HOST_PATH:PATH=//p' CMakeCache.txt)"
-          "$QT_HOST_PATH/libexec/androiddeployqt" \
+          "$QT_HOST_PATH/bin/androiddeployqt" \
             --input android-Level-Headed-deployment-settings.json \
             --output android-build \
             --apk android-build/Level-Headed.apk \
