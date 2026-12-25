@@ -15,6 +15,8 @@
 #include <QMessageBox>
 #include <QTimer>
 #include <QUrl>
+#include <QApplication>
+#include <QScreen>
 
 Main_Window::Main_Window(QWidget *parent, QApplication *application) :
     QDialog(parent, Qt::WindowMinimizeButtonHint | Qt::WindowCloseButtonHint),
@@ -23,6 +25,12 @@ Main_Window::Main_Window(QWidget *parent, QApplication *application) :
     assert(application);
     this->setWindowFlags(this->windowFlags() & ~Qt::WindowContextHelpButtonHint);
     ui->setupUi(this);
+    #ifdef Q_OS_ANDROID
+    if (QScreen *screen = QApplication::primaryScreen()) {
+        this->setMinimumSize(0, 0);
+        this->setGeometry(screen->availableGeometry());
+    }
+    #endif
     this->setWindowTitle(Common_Strings::STRING_LEVEL_HEADED+" "+Version::VERSION);
     this->ui->btnGenerateGame->setText(Common_Strings::STRING_GENERATE_A_GAME);
     this->readableConfigFile = new Readable_Config_File();

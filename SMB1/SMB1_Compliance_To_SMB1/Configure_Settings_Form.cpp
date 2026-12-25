@@ -14,6 +14,8 @@
 #include <QTime>
 #include <QMessageBox>
 #include <QDir>
+#include <QApplication>
+#include <QScreen>
 #include <assert.h>
 
 const static QString STRING_UPDATES_LINK = "https://github.com/Coolcord/Level-Headed/releases";
@@ -30,6 +32,12 @@ Configure_Settings_Form::Configure_Settings_Form(QWidget *parent, const QString 
     this->pluginSettings = pluginSettings;
     this->writerPlugin = writerPlugin;
     ui->setupUi(this);
+    #ifdef Q_OS_ANDROID
+    if (QScreen *screen = QApplication::primaryScreen()) {
+        this->setMinimumSize(0, 0);
+        this->setGeometry(screen->availableGeometry());
+    }
+    #endif
 
     //Set the About Text
     this->ui->textAbout->setHtml("<p align=\"center\">"+Common_Strings::STRING_LEVEL_HEADED+" "+Version::VERSION+Common_Strings::STRING_HTML_NEW_LINE+
