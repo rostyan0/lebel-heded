@@ -49,7 +49,12 @@ set(FORMS
 set(RC_FILE Level-Headed.rc)
 
 # Remove WIN32 if you want the console window
-add_executable(${PROJECT_NAME} WIN32 ${SOURCES} ${HEADERS} ${FORMS} ${RC_FILE})
+qt_add_executable(${PROJECT_NAME} WIN32 MANUAL_FINALIZATION
+    ${SOURCES}
+    ${HEADERS}
+    ${FORMS}
+    ${RC_FILE}
+)
 
 target_link_libraries(${PROJECT_NAME} PRIVATE
     Qt6::Core
@@ -57,6 +62,8 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
     Qt6::Widgets
     Qt6::Network
 )
+
+qt_finalize_executable(${PROJECT_NAME})
 
 include(GNUInstallDirs)
 install(TARGETS ${PROJECT_NAME}

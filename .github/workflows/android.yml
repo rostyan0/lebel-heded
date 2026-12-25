@@ -46,9 +46,10 @@ jobs:
             -DCMAKE_BUILD_TYPE=Release
           cmake --build . --parallel
           cmake --build . --target apk
+          test -s Level-Headed/android-build/Level-Headed.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Level-Headed-Android
-          path: build/**/*.apk
+          path: build/Level-Headed/android-build/Level-Headed.apk
