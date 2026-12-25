@@ -18,18 +18,18 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Setup Android SDK & NDK
-        uses: android-actions/setup-android@v3
-
-      - name: Install Android NDK 21
-        run: sdkmanager --install "ndk;21.4.7075529" "platforms;android-31" "build-tools;31.0.0"
-
       - name: Install Qt 5.15.2 for Android
-        uses: jurplel/install-qt-action@v3
+        uses: jurplel/install-qt-action@v4
         with:
           version: '5.15.2'
           target: 'android'
           arch: 'android_arm64_v8a'
+          install-deps: 'true'
+
+      - name: Install Android NDK 21 & SDK Build Tools
+        run: |
+          yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses || true
+          $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --install "ndk;21.4.7075529" "platforms;android-31" "build-tools;31.0.0"
 
       - name: Configure & Build with CMake
         env:
