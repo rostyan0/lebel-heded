@@ -79,6 +79,7 @@ if(ANDROID)
             PREFIX ""
             OUTPUT_NAME "${plugin_target}"
             SUFFIX ".so"
+            LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/android-plugins"
         )
         add_dependencies(${PROJECT_NAME} ${plugin_target})
     endforeach()
@@ -87,7 +88,7 @@ if(ANDROID)
         QT_ANDROID_MIN_SDK_VERSION 21
         QT_ANDROID_TARGET_SDK_VERSION 31
         QT_ANDROID_EXTRA_LIBS
-            "$<TARGET_FILE:SMB1_Compliance_Generator>;$<TARGET_FILE:SMB1_Compliance_To_SMB1>;$<TARGET_FILE:SMB1_Writer>;$<TARGET_FILE:Hexagon>;$<TARGET_FILE:Sequential_Archive>"
+            "${CMAKE_BINARY_DIR}/android-plugins/SMB1_Compliance_Generator.so;${CMAKE_BINARY_DIR}/android-plugins/SMB1_Compliance_To_SMB1.so;${CMAKE_BINARY_DIR}/android-plugins/SMB1_Writer.so;${CMAKE_BINARY_DIR}/android-plugins/Hexagon.so;${CMAKE_BINARY_DIR}/android-plugins/Sequential_Archive.so"
     )
 endif()
 
