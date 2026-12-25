@@ -45,11 +45,17 @@ jobs:
             -DANDROID_PLATFORM=android-21 \
             -DCMAKE_BUILD_TYPE=Release
           cmake --build . --parallel
-          cmake --build . --target apk
-          test -s Level-Headed/android-build/Level-Headed.apk
+          cmake --build . --target Level-Headed_prepare_apk_dir
+          QT_HOST_PATH="$(sed -n 's/^QT_HOST_PATH:PATH=//p' CMakeCache.txt)"
+          "$QT_HOST_PATH/libexec/androiddeployqt" \
+            --input android-Level-Headed-deployment-settings.json \
+            --output android-build \
+            --apk android-build/Level-Headed.apk \
+            --android-platform android-31
+          test -s android-build/Level-Headed.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Level-Headed-Android
-          path: build/Level-Headed/android-build/Level-Headed.apk
+          path: build/android-build/Level-Headed.apk
