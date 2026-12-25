@@ -46,11 +46,11 @@ bool Plugin_Handler::Create_Directories() {
 
     #ifdef Q_OS_ANDROID
     const QList<QPair<QString, QString>> bundledPlugins = {
-        {QStringLiteral("SMB1_Compliance_Generator.so"), Common_Strings::STRING_PLUGINS + "/Generators/SMB1_Compliance_Generator.so"},
-        {QStringLiteral("SMB1_Compliance_To_SMB1.so"), Common_Strings::STRING_PLUGINS + "/Interpreters/SMB1_Compliance_To_SMB1.so"},
-        {QStringLiteral("SMB1_Writer.so"), Common_Strings::STRING_PLUGINS + "/Writers/SMB1_Writer.so"},
-        {QStringLiteral("Hexagon.so"), Common_Strings::STRING_PLUGINS + "/Hexagon.so"},
-        {QStringLiteral("Sequential_Archive.so"), Common_Strings::STRING_PLUGINS + "/Sequential_Archive.so"}
+        {QStringLiteral("libSMB1_Compliance_Generator.so"), Common_Strings::STRING_PLUGINS + "/Generators/SMB1_Compliance_Generator.so"},
+        {QStringLiteral("libSMB1_Compliance_To_SMB1.so"), Common_Strings::STRING_PLUGINS + "/Interpreters/SMB1_Compliance_To_SMB1.so"},
+        {QStringLiteral("libSMB1_Writer.so"), Common_Strings::STRING_PLUGINS + "/Writers/SMB1_Writer.so"},
+        {QStringLiteral("libHexagon.so"), Common_Strings::STRING_PLUGINS + "/Hexagon.so"},
+        {QStringLiteral("libSequential_Archive.so"), Common_Strings::STRING_PLUGINS + "/Sequential_Archive.so"}
     };
     for (const auto &plugin : bundledPlugins) {
         const QString source = QApplication::applicationDirPath() + "/" + plugin.first;
