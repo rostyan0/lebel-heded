@@ -67,7 +67,8 @@ if(ANDROID)
     add_subdirectory(../SMB1/SMB1_Compliance_Generator plugins/SMB1_Compliance_Generator)
     add_subdirectory(../SMB1/SMB1_Compliance_To_SMB1 plugins/SMB1_Compliance_To_SMB1)
     add_subdirectory(../SMB1/SMB1_Writer plugins/SMB1_Writer)
-    add_subdirectory(AndroidPlugins plugins/AndroidPlugins)
+    add_subdirectory(../../Hexagon/Hexagon plugins/Hexagon)
+    add_subdirectory(../../Sequential_Archive/Sequential_Archive plugins/Sequential_Archive)
 
     foreach(plugin_target IN ITEMS
             SMB1_Compliance_Generator
@@ -81,6 +82,7 @@ if(ANDROID)
             SUFFIX ".so"
             LIBRARY_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/android-plugins"
         )
+        target_compile_options(${plugin_target} PRIVATE -Wno-error)
         add_dependencies(${PROJECT_NAME} ${plugin_target})
     endforeach()
 

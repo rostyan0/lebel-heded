@@ -37,9 +37,9 @@ jobs:
           git clone --quiet https://github.com/Coolcord/C_Common_Code.git ../C_Common_Code
           git -C ../C_Common_Code checkout --quiet 9ea3b6b8cd392d8b2f7b8d9552cff48a1cedd9e1
           git clone --quiet https://github.com/Coolcord/Hexagon.git ../Hexagon
-          git -C ../Hexagon checkout --quiet ca440f2beb0344795b240775e28d638af465fdb2
+          git -C ../Hexagon checkout --quiet 073a2eca4d4e32e9087e102b25d8cae22fe828b5
           git clone --quiet https://github.com/Coolcord/Sequential_Archive.git ../Sequential_Archive
-          git -C ../Sequential_Archive checkout --quiet c3be23f551875a01e0de1a4b7054f0ea9dc57c1e
+          git -C ../Sequential_Archive checkout --quiet 001d3ca80f7e30905837459b0990f00716c0de41
 
       - name: Configure & Build with CMake
         run: |
