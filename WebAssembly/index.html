@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SMB1 Randomizer (WebAssembly scaffold)</title>
+</head>
+<body>
+  <main>
+    <h1>SMB1 Randomizer</h1>
+    <p>This WebAssembly build is a scaffold. The randomizer is not linked yet.</p>
+    <label for="rom">Choose an SMB1 .nes ROM</label>
+    <input id="rom" type="file" accept=".nes,application/octet-stream">
+    <button id="randomize" type="button" disabled>Randomize</button>
+    <p id="status" role="status" aria-live="polite"></p>
+    <a id="download" hidden>Download randomized ROM</a>
+  </main>
+  <script src="build/smb1_randomizer.js"></script>
+  <script>
+    const romInput = document.getElementById("rom");
+    const randomizeButton = document.getElementById("randomize");
+    const status = document.getElementById("status");
+    const download = document.getElementById("download");
+
+    createSmb1Randomizer().then((module) => {
+      randomizeButton.disabled = false;
+      randomizeButton.addEventListener("click", () => {
+        const rom = romInput.files[0];
+        if (!rom) {
+          status.textContent = "Choose a .nes ROM first.";
+          return;
+        }
+        module._randomize_rom(0, 0);
+        status.textContent = "The randomizer core is not included in this scaffold; no output was generated.";
+        download.hidden = true;
+      });
+    }).catch((error) => {
+      status.textContent = `Unable to load WebAssembly: ${error.message}`;
+      randomizeButton.disabled = true;
+    });
+  </script>
+</body>
+</html>

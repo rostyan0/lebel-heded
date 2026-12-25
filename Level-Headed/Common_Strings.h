@@ -1,9 +1,19 @@
 #ifndef COMMON_STRINGS_H
 #define COMMON_STRINGS_H
 
+#include <QApplication>
+#include <QStandardPaths>
 #include <QString>
 
 namespace Common_Strings {
+    inline QString Application_Data_Directory() {
+        #ifdef Q_OS_ANDROID
+        return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation);
+        #else
+        return QApplication::applicationDirPath();
+        #endif
+    }
+
     const static QString STRING_LEVEL_HEADED = "Level-Headed";
     const static QString STRING_PLUGINS = "Plugins";
     const static QString STRING_GENERATORS = "Generators";

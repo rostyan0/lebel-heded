@@ -18,33 +18,47 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
 
-      - name: Install Qt 5.15.2 for Android
+      - name: Install Qt 6.4.2 for Android
         uses: jurplel/install-qt-action@v4
         with:
-          version: '5.15.2'
+          version: '6.4.2'
           target: 'android'
           arch: 'android_arm64_v8a'
           install-deps: 'true'
 
-      - name: Install Android NDK 21 & SDK Build Tools
+      - name: Install Android NDK 23 & SDK Build Tools
         run: |
           yes | $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --licenses || true
-          $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --install "ndk;21.4.7075529" "platforms;android-31" "build-tools;31.0.0"
+          $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --install "ndk;23.1.7779620" "platforms;android-31" "build-tools;33.0.2"
+          echo "ANDROID_NDK_ROOT=$ANDROID_SDK_ROOT/ndk/23.1.7779620" >> "$GITHUB_ENV"
+
+      - name: Checkout shared source dependency
+        run: |
+          git clone --quiet https://github.com/Coolcord/C_Common_Code.git ../C_Common_Code
+          git -C ../C_Common_Code checkout --quiet 9ea3b6b8cd392d8b2f7b8d9552cff48a1cedd9e1
+          git clone --quiet https://github.com/Coolcord/Hexagon.git ../Hexagon
+          git -C ../Hexagon checkout --quiet 073a2eca4d4e32e9087e102b25d8cae22fe828b5
+          git clone --quiet https://github.com/Coolcord/Sequential_Archive.git ../Sequential_Archive
+          git -C ../Sequential_Archive checkout --quiet 001d3ca80f7e30905837459b0990f00716c0de41
 
       - name: Configure & Build with CMake
-        env:
-          ANDROID_NDK_ROOT: ${{ env.ANDROID_SDK_ROOT }}/ndk/21.4.7075529
         run: |
           mkdir build && cd build
           qt-cmake ../Level-Headed \
             -DANDROID_ABI=arm64-v8a \
             -DANDROID_PLATFORM=android-21 \
             -DCMAKE_BUILD_TYPE=Release
-          cmake --build . --parallel
-          cmake --build . --target apk
+          cmake --build . --target Level-Headed_prepare_apk_dir --parallel
+          QT_HOST_PATH="$(sed -n 's/^QT_HOST_PATH:PATH=//p' CMakeCache.txt)"
+          "$QT_HOST_PATH/bin/androiddeployqt" \
+            --input android-Level-Headed-deployment-settings.json \
+            --output android-build \
+            --apk android-build/Level-Headed.apk \
+            --android-platform android-31
+          test -s android-build/Level-Headed.apk
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: Level-Headed-Android
-          path: build/**/*.apk
+          path: build/android-build/Level-Headed.apk

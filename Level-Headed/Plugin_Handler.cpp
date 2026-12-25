@@ -8,6 +8,8 @@
 #include <QDir>
 #include <QTextStream>
 #include <QApplication>
+#include <QList>
+#include <QPair>
 #include <QMessageBox>
 #include <assert.h>
 
@@ -20,63 +22,54 @@ Plugin_Handler::Plugin_Handler(Main_Window *window, Readable_Config_File *readab
 }
 
 bool Plugin_Handler::Create_Directories() {
-    //Make sure the root folder exists
-    QDir dir(QApplication::applicationDirPath());
-    if (!dir.exists()) {
+    const QString applicationDirectory = Common_Strings::Application_Data_Directory();
+    QDir dir;
+    if (applicationDirectory.isEmpty() || !dir.mkpath(applicationDirectory)) {
         this->Show_Read_Write_Error();
         return false;
     }
 
-    //Make the data folder
-    QString dataPath = QApplication::applicationDirPath() + "/" + Common_Strings::STRING_DATA;
-    if (!dir.exists(dataPath)) {
-        if (!dir.mkdir(dataPath)) {
+    const QStringList directories = {
+        Common_Strings::STRING_DATA,
+        Common_Strings::STRING_LEVELS,
+        Common_Strings::STRING_CONFIG,
+        Common_Strings::STRING_PLUGINS + "/" + Common_Strings::STRING_GENERATORS,
+        Common_Strings::STRING_PLUGINS + "/" + Common_Strings::STRING_INTERPRETERS,
+        Common_Strings::STRING_PLUGINS + "/" + Common_Strings::STRING_WRITERS
+    };
+    for (const QString &directory : directories) {
+        if (!dir.mkpath(applicationDirectory + "/" + directory)) {
             this->Show_Read_Write_Error();
             return false;
         }
     }
 
-    //Make the levels folder
-    QString levelPath = QApplication::applicationDirPath() + "/" + Common_Strings::STRING_LEVELS;
-    if (!dir.exists(levelPath)) {
-        if (!dir.mkdir(levelPath)) {
+    #ifdef Q_OS_ANDROID
+    const QList<QPair<QString, QString>> bundledPlugins = {
+        {QStringLiteral("libSMB1_Compliance_Generator.so"), Common_Strings::STRING_PLUGINS + "/Generators/SMB1_Compliance_Generator.so"},
+        {QStringLiteral("libSMB1_Compliance_To_SMB1.so"), Common_Strings::STRING_PLUGINS + "/Interpreters/SMB1_Compliance_To_SMB1.so"},
+        {QStringLiteral("libSMB1_Writer.so"), Common_Strings::STRING_PLUGINS + "/Writers/SMB1_Writer.so"},
+        {QStringLiteral("libHexagon.so"), Common_Strings::STRING_PLUGINS + "/Hexagon.so"},
+        {QStringLiteral("libSequential_Archive.so"), Common_Strings::STRING_PLUGINS + "/Sequential_Archive.so"}
+    };
+    for (const auto &plugin : bundledPlugins) {
+        const QString source = QApplication::applicationDirPath() + "/" + plugin.first;
+        const QString destination = applicationDirectory + "/" + plugin.second;
+        if (!QFile::exists(source)) {
+            QMessageBox::critical(this->widget, Common_Strings::STRING_LEVEL_HEADED,
+                                  "The Android package is missing " + plugin.first + ".");
+            return false;
+        }
+        if (QFile::exists(destination) && !QFile::remove(destination)) {
+            this->Show_Read_Write_Error();
+            return false;
+        }
+        if (!QFile::copy(source, destination)) {
             this->Show_Read_Write_Error();
             return false;
         }
     }
-
-    //Make the plugins folder
-    QString pluginPath = QApplication::applicationDirPath() + "/" + Common_Strings::STRING_PLUGINS;
-    if (!dir.exists(pluginPath)) {
-        if (!dir.mkdir(pluginPath)) {
-            this->Show_Read_Write_Error();
-            return false;
-        }
-    } 
-    if (!dir.cd(pluginPath)) {
-        this->Show_Read_Write_Error();
-        return false;
-    }
-
-    //Make the subdirectory folders
-    if (!dir.exists(pluginPath + "/" + Common_Strings::STRING_GENERATORS)) {
-        if (!dir.mkdir(pluginPath + "/" + Common_Strings::STRING_GENERATORS)) {
-            this->Show_Read_Write_Error();
-            return false;
-        }
-    }
-    if (!dir.exists(pluginPath + "/" + Common_Strings::STRING_INTERPRETERS)) {
-        if (!dir.mkdir(pluginPath + "/" + Common_Strings::STRING_INTERPRETERS)) {
-            this->Show_Read_Write_Error();
-            return false;
-        }
-    }
-    if (!dir.exists(pluginPath + "/" + Common_Strings::STRING_WRITERS)) {
-        if (!dir.mkdir(pluginPath + "/" + Common_Strings::STRING_WRITERS)) {
-            this->Show_Read_Write_Error();
-            return false;
-        }
-    }
+    #endif
 
     return true;
 }
@@ -156,7 +149,7 @@ QString Plugin_Handler::Get_Interpreter_Name(QString writerPlugin, QString gener
 }
 
 bool Plugin_Handler::Save_Currently_Loaded_Plugins(const QString &writerPlugin, const QString &generatorPlugin) {
-    QString settingsFile = QApplication::applicationDirPath() + "/" + Common_Strings::STRING_CONFIG + "/" + Common_Strings::STRING_LEVEL_HEADED_SETTINGS_FILENAME;
+    QString settingsFile = Common_Strings::Application_Data_Directory() + "/" + Common_Strings::STRING_CONFIG + "/" + Common_Strings::STRING_LEVEL_HEADED_SETTINGS_FILENAME;
     bool ret1 = this->readableConfigFile->Open(settingsFile);
     if (!ret1) ret1 = this->readableConfigFile->Open_Without_Loading(settingsFile);
     bool ret2 = this->readableConfigFile->Set_Value("Version", Version::VERSION);
@@ -167,7 +160,7 @@ bool Plugin_Handler::Save_Currently_Loaded_Plugins(const QString &writerPlugin, 
 }
 
 bool Plugin_Handler::Get_Previously_Loaded_Plugins(QString &writerPlugin, QString &generatorPlugin) {
-    this->readableConfigFile->Open(QApplication::applicationDirPath() + "/" + Common_Strings::STRING_CONFIG + "/" + Common_Strings::STRING_LEVEL_HEADED_SETTINGS_FILENAME);
+    this->readableConfigFile->Open(Common_Strings::Application_Data_Directory() + "/" + Common_Strings::STRING_CONFIG + "/" + Common_Strings::STRING_LEVEL_HEADED_SETTINGS_FILENAME);
     if (this->readableConfigFile->Get_Value("Writer_Plugin", writerPlugin) &&
         this->readableConfigFile->Get_Value("Generator_Plugin", generatorPlugin)) {
         return true;
@@ -190,7 +183,7 @@ QStringList Plugin_Handler::Get_Plugins_From_Folder(const QString &folder) {
     filters.append("*" + Common_Strings::STRING_PLUGIN_EXTENSION);
 
     //Get all of the available plugins in the directory
-    QDir dir(QApplication::applicationDirPath());
+    QDir dir(Common_Strings::Application_Data_Directory());
     if (!dir.cd(Common_Strings::STRING_PLUGINS) || !dir.cd(folder)) {
         this->Show_Read_Write_Error();
         return QStringList();

@@ -11,7 +11,6 @@
 #include <QStringList>
 #include <QCryptographicHash>
 #include <QByteArray>
-#include <QUrl>
 #include <QDebug>
 #include <assert.h>
 
@@ -35,19 +34,34 @@ void ROM_Handler::Set_Sequential_Archive_Handler(Sequential_Archive_Handler *seq
 
 QString ROM_Handler::Install_ROM() {
     assert(this->sequentialArchiveHandler);
+    #ifdef Q_OS_ANDROID
+    if (QMessageBox::question(this->parent, Common_Strings::STRING_LEVEL_HEADED,
+                              "Choose your base ROM. Android will grant access to the selected file.",
+                              QMessageBox::Ok | QMessageBox::Cancel, QMessageBox::Ok) != QMessageBox::Ok) {
+        return QString();
+    }
+    QString fileLocation = QFileDialog::getOpenFileName(this->parent, "Open a ROM", this->applicationLocation, "All Files (*)");
+    #else
     QString fileLocation = QFileDialog::getOpenFileName(this->parent, "Open a ROM", this->applicationLocation, "NES ROMs (*.nes *.fds)");
+    #endif
     if (fileLocation == nullptr || fileLocation.isEmpty()) return QString();
 
+    #ifdef Q_OS_ANDROID
+    const bool isDocumentUri = fileLocation.startsWith("content://");
+    #else
+    const bool isDocumentUri = false;
+    #endif
+
     QFile file(fileLocation);
-    if (!file.exists()) {
+    if (!isDocumentUri && !file.exists()) {
         QMessageBox::critical(this->parent, Common_Strings::STRING_LEVEL_HEADED,
                               fileLocation + " could not be found!", QMessageBox::Ok);
         return QString();
     }
-    if (!file.open(QFile::ReadWrite)) {
+    if (!file.open(QFile::ReadOnly)) {
         QMessageBox::critical(this->parent, Common_Strings::STRING_LEVEL_HEADED,
                               Common_Strings::STRING_LEVEL_HEADED +
-                              " does not have proper read/write permissions to access " +
+                              " does not have permission to read " +
                               file.fileName() + ". Cannot continue!", QMessageBox::Ok);
         return QString();
     }

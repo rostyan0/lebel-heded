@@ -3,6 +3,7 @@
 #include "CLI_Passthrough.h"
 #include "Plugin_Handler.h"
 #include "Interpreter_Interface.h"
+#include "Common_Strings.h"
 #include "../../C_Common_Code/Qt/Random/Random.h"
 #include <QApplication>
 #include <QTime>
@@ -16,9 +17,13 @@ int main(int argc, char *argv[]) {
 
     Random::Get_Instance().Seed(QString::number(QTime::currentTime().msecsSinceStartOfDay()), 1);
     if (!w.Create_Directories()) return 1;
-    if (!w.Populate_Writers()) return 1;
+    if (!w.Populate_Writers()) {
+        #ifndef Q_OS_ANDROID
+        return 1;
+        #endif
+    }
 
-    CLI_Passthrough cliPassthrough(argc, argv, QApplication::applicationDirPath());
+    CLI_Passthrough cliPassthrough(argc, argv, Common_Strings::Application_Data_Directory());
     if (cliPassthrough.Was_Command_Line_Mode_Requested()) { //Run in Command Line Mode
         return static_cast<int>(cliPassthrough.Run_Commands()) == 1;
     } else { //Run in GUI Mode
