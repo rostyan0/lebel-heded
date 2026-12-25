@@ -90,10 +90,11 @@ Enemy_Item::Enemy_Item Continuous_Enemies_Spawner::Determine_Continuous_Enemies_
     //Get the Specified Spawner by Priority
     std::array<unsigned int, 3> order = {0,1,2};
     switch (this->args->difficultySpawnerPriority) {
-    case 0: //Random
+    case 0: { //Random
         std::mt19937 engine(static_cast<std::mt19937::result_type>(Random::Get_Instance().Get_Num(2147483647)));
         std::shuffle(order.begin(), order.end(), engine);
         break;
+    }
     case 1: //Lakitus > Flying Cheep-Cheeps > Bullet Bills
         order = {0,1,2};
         break;
