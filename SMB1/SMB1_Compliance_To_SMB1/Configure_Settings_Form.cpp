@@ -34,19 +34,6 @@ Configure_Settings_Form::Configure_Settings_Form(QWidget *parent, const QString 
     this->pluginSettings = pluginSettings;
     this->writerPlugin = writerPlugin;
     ui->setupUi(this);
-    #ifdef Q_OS_ANDROID
-    if (QScreen *screen = QApplication::primaryScreen()) {
-        this->setMinimumSize(0, 0);
-        this->setGeometry(screen->availableGeometry());
-    }
-    for (QScrollArea *area : this->findChildren<QScrollArea *>()) {
-        area->setWidgetResizable(true);
-        if (QWidget *contents = area->widget()) {
-            contents->setMinimumWidth(0);
-            contents->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Preferred);
-        }
-    }
-    #endif
 
     //Set the About Text
     this->ui->textAbout->setHtml("<p align=\"center\">"+Common_Strings::STRING_LEVEL_HEADED+" "+Version::VERSION+Common_Strings::STRING_HTML_NEW_LINE+
@@ -60,6 +47,21 @@ Configure_Settings_Form::Configure_Settings_Form(QWidget *parent, const QString 
     this->tabDifficulty = new Tab_Difficulty(this, applicationLocation, writerPlugin, this->ui, pluginSettings);
     this->tabLevelGenerator = new Tab_Level_Generator(this, applicationLocation, writerPlugin, this->ui, pluginSettings, this->tabBaseGame);
     this->setWindowFlags(this->windowFlags() & ~Qt::WindowContextHelpButtonHint);
+    #ifdef Q_OS_ANDROID
+    if (QScreen *screen = QApplication::primaryScreen()) {
+        const QRect availableGeometry = screen->availableGeometry();
+        this->setMinimumSize(0, 0);
+        this->setMaximumSize(availableGeometry.size());
+        this->setGeometry(availableGeometry);
+        for (QScrollArea *area : this->findChildren<QScrollArea *>()) {
+            area->setWidgetResizable(true);
+            if (QWidget *contents = area->widget()) {
+                contents->setMinimumWidth(0);
+                contents->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Preferred);
+            }
+        }
+    }
+    #endif
     this->Load_Settings();
     this->ui->tabWidget->setCurrentIndex(this->pluginSettings->tab);
     this->tabBaseGame->Enable_Partial_Support_Mode(this->ui->comboBaseROM->currentText().startsWith(ROM_Filename::STRING_PARTIAL_SUPPORT));
