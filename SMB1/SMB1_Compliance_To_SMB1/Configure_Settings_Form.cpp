@@ -16,6 +16,8 @@
 #include <QDir>
 #include <QApplication>
 #include <QScreen>
+#include <QScrollArea>
+#include <QSizePolicy>
 #include <assert.h>
 
 const static QString STRING_UPDATES_LINK = "https://github.com/Coolcord/Level-Headed/releases";
@@ -36,6 +38,13 @@ Configure_Settings_Form::Configure_Settings_Form(QWidget *parent, const QString 
     if (QScreen *screen = QApplication::primaryScreen()) {
         this->setMinimumSize(0, 0);
         this->setGeometry(screen->availableGeometry());
+    }
+    for (QScrollArea *area : this->findChildren<QScrollArea *>()) {
+        area->setWidgetResizable(true);
+        if (QWidget *contents = area->widget()) {
+            contents->setMinimumWidth(0);
+            contents->setSizePolicy(QSizePolicy::Ignored, QSizePolicy::Preferred);
+        }
     }
     #endif
 

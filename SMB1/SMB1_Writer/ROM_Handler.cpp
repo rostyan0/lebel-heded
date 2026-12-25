@@ -13,7 +13,81 @@
 #include <QByteArray>
 #include <QUrl>
 #include <QDebug>
+#include <QTemporaryFile>
 #include <assert.h>
+
+#ifdef Q_OS_ANDROID
+#include <QJniEnvironment>
+#include <QJniObject>
+#include <QNativeInterface>
+
+static bool Copy_Content_Uri_To_Temporary_File(const QString &uriString, QTemporaryFile &destination) {
+    if (!destination.open()) return false;
+
+    QJniObject context = QNativeInterface::QAndroidApplication::context();
+    QJniObject resolver = context.callObjectMethod(
+        "getContentResolver", "()Landroid/content/ContentResolver;");
+    QJniObject javaUriString = QJniObject::fromString(uriString);
+    QJniObject uri = QJniObject::callStaticObjectMethod(
+        "android/net/Uri", "parse", "(Ljava/lang/String;)Landroid/net/Uri;",
+        javaUriString.object<jstring>());
+    QJniObject inputStream = resolver.callObjectMethod(
+        "openInputStream", "(Landroid/net/Uri;)Ljava/io/InputStream;",
+        uri.object<jobject>());
+
+    QJniEnvironment env;
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
+        destination.close();
+        return false;
+    }
+    if (!inputStream.isValid()) {
+        destination.close();
+        return false;
+    }
+
+    constexpr jsize bufferSize = 8192;
+    jbyteArray buffer = env->NewByteArray(bufferSize);
+    if (!buffer) {
+        if (env->ExceptionCheck()) env->ExceptionClear();
+        inputStream.callMethod<void>("close", "()V");
+        destination.close();
+        return false;
+    }
+
+    bool success = true;
+    while (true) {
+        const jint bytesRead = inputStream.callMethod<jint>("read", "([B)I", buffer);
+        if (env->ExceptionCheck()) {
+            env->ExceptionClear();
+            success = false;
+            break;
+        }
+        if (bytesRead <= 0) break;
+
+        jbyte chunk[bufferSize];
+        env->GetByteArrayRegion(buffer, 0, bytesRead, chunk);
+        if (env->ExceptionCheck()) {
+            env->ExceptionClear();
+            success = false;
+            break;
+        }
+        if (destination.write(reinterpret_cast<const char *>(chunk), bytesRead) != bytesRead) {
+            success = false;
+            break;
+        }
+    }
+
+    env->DeleteLocalRef(buffer);
+    inputStream.callMethod<void>("close", "()V");
+    if (env->ExceptionCheck()) {
+        env->ExceptionClear();
+        success = false;
+    }
+    destination.close();
+    return success;
+}
+#endif
 
 ROM_Handler::ROM_Handler(QWidget *parent, const QString &applicationLocation) {
     this->sequentialArchiveHandler = nullptr;
@@ -41,6 +115,19 @@ QString ROM_Handler::Install_ROM() {
     QString fileLocation = QFileDialog::getOpenFileName(this->parent, "Open a ROM", this->applicationLocation, "NES ROMs (*.nes *.fds)");
     #endif
     if (fileLocation == nullptr || fileLocation.isEmpty()) return QString();
+
+    QTemporaryFile importedROM;
+    #ifdef Q_OS_ANDROID
+    if (QUrl(fileLocation).scheme() == "content") {
+        if (!Copy_Content_Uri_To_Temporary_File(fileLocation, importedROM)) {
+            QMessageBox::critical(this->parent, Common_Strings::STRING_LEVEL_HEADED,
+                                  "Unable to read the selected ROM. Please select it again using Android's file picker.",
+                                  QMessageBox::Ok);
+            return QString();
+        }
+        fileLocation = importedROM.fileName();
+    }
+    #endif
 
     QFile file(fileLocation);
     if (!file.exists()) {
