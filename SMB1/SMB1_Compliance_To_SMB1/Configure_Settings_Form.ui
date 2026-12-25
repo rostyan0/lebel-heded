@@ -1,0 +1,3687 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Configure_Settings_Form</class>
+ <widget class="QDialog" name="Configure_Settings_Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>777</width>
+    <height>781</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Configure Settings</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <widget class="QWidget" name="tabAbout">
+      <attribute name="title">
+       <string>About</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_5">
+       <item>
+        <spacer name="verticalSpacer_6">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeType">
+          <enum>QSizePolicy::Expanding</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <widget class="QTextBrowser" name="textAbout">
+         <property name="sizePolicy">
+          <sizepolicy hsizetype="MinimumExpanding" vsizetype="MinimumExpanding">
+           <horstretch>0</horstretch>
+           <verstretch>0</verstretch>
+          </sizepolicy>
+         </property>
+         <property name="font">
+          <font>
+           <pointsize>12</pointsize>
+          </font>
+         </property>
+         <property name="styleSheet">
+          <string notr="true">background-color: transparent;</string>
+         </property>
+         <property name="frameShape">
+          <enum>QFrame::NoFrame</enum>
+         </property>
+         <property name="frameShadow">
+          <enum>QFrame::Plain</enum>
+         </property>
+         <property name="lineWidth">
+          <number>0</number>
+         </property>
+         <property name="verticalScrollBarPolicy">
+          <enum>Qt::ScrollBarAsNeeded</enum>
+         </property>
+         <property name="sizeAdjustPolicy">
+          <enum>QAbstractScrollArea::AdjustToContents</enum>
+         </property>
+         <property name="html">
+          <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Open Sans'; font-size:12pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;A Random Level Generator for Super Mario Bros. on the NES&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;Created by Coolcord&lt;/span&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Coolcord/Level-Headed/master/LICENSE&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4;&quot;&gt;License&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;		&lt;/span&gt;&lt;a href=&quot;https://raw.githubusercontent.com/Coolcord/Level-Headed/master/Doc/Credits.txt&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4;&quot;&gt;Credits&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;a href=&quot;https://github.com/Coolcord/Level-Headed/releases&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4; vertical-align:middle;&quot;&gt;Get Updates&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;	&lt;/span&gt;&lt;a href=&quot;https://github.com/Coolcord/Level-Headed&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4; vertical-align:middle;&quot;&gt;Source Code&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p align=&quot;center&quot; style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4; vertical-align:middle;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;Level-Headed is far from complete and is still under development. However, the levels it generates should be very playable. If you find a bug, please report it &lt;/span&gt;&lt;a href=&quot;https://github.com/Coolcord/Level-Headed/issues&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4;&quot;&gt;here&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;More information about Level-Headed can be found on the &lt;/span&gt;&lt;a href=&quot;https://github.com/Coolcord/Level-Headed/wiki&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; text-decoration: underline; color:#007af4;&quot;&gt;wiki&lt;/span&gt;&lt;/a&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2'; vertical-align:middle;&quot;&gt;.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+         </property>
+         <property name="overwriteMode">
+          <bool>false</bool>
+         </property>
+         <property name="textInteractionFlags">
+          <set>Qt::LinksAccessibleByKeyboard|Qt::LinksAccessibleByMouse</set>
+         </property>
+         <property name="openExternalLinks">
+          <bool>true</bool>
+         </property>
+        </widget>
+       </item>
+       <item>
+        <spacer name="verticalSpacer_7">
+         <property name="orientation">
+          <enum>Qt::Vertical</enum>
+         </property>
+         <property name="sizeType">
+          <enum>QSizePolicy::Expanding</enum>
+         </property>
+         <property name="sizeHint" stdset="0">
+          <size>
+           <width>20</width>
+           <height>40</height>
+          </size>
+         </property>
+        </spacer>
+       </item>
+       <item>
+        <layout class="QVBoxLayout" name="layoutConfigs">
+         <item>
+          <widget class="QLabel" name="lblConfigs">
+           <property name="text">
+            <string>Save Your Level-Headed Settings for Later or Share Them with Other Players:</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <layout class="QHBoxLayout" name="horizontalLayout_10">
+           <item>
+            <widget class="QPushButton" name="btnSaveConfig">
+             <property name="text">
+              <string>Save Config</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QPushButton" name="btnLoadConfig">
+             <property name="text">
+              <string>Load Config</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabBaseGame">
+      <attribute name="title">
+       <string>Base Game</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_8">
+       <item>
+        <widget class="QScrollArea" name="scrollBaseGame">
+         <property name="widgetResizable">
+          <bool>true</bool>
+         </property>
+         <widget class="QWidget" name="scrollAreaWidgetContents">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>735</width>
+            <height>681</height>
+           </rect>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_2">
+           <item>
+            <layout class="QVBoxLayout" name="verticalLayout_6">
+             <item>
+              <widget class="QGroupBox" name="groupBaseROM">
+               <property name="title">
+                <string>Base ROM:</string>
+               </property>
+               <property name="flat">
+                <bool>true</bool>
+               </property>
+               <layout class="QVBoxLayout" name="verticalLayout_10">
+                <property name="leftMargin">
+                 <number>0</number>
+                </property>
+                <property name="topMargin">
+                 <number>0</number>
+                </property>
+                <property name="rightMargin">
+                 <number>0</number>
+                </property>
+                <property name="bottomMargin">
+                 <number>0</number>
+                </property>
+                <item>
+                 <layout class="QVBoxLayout" name="layoutBaseROM">
+                  <item>
+                   <widget class="QComboBox" name="comboBaseROM"/>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnInstallNewROM">
+                    <property name="text">
+                     <string>Install a new ROM</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout">
+                  <item>
+                   <widget class="QLabel" name="lblOutputROMLocation">
+                    <property name="text">
+                     <string>Output ROM location:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="leOutputROMLocation"/>
+                  </item>
+                  <item>
+                   <widget class="QPushButton" name="btnOutputROMLocation">
+                    <property name="minimumSize">
+                     <size>
+                      <width>30</width>
+                      <height>0</height>
+                     </size>
+                    </property>
+                    <property name="maximumSize">
+                     <size>
+                      <width>30</width>
+                      <height>16777215</height>
+                     </size>
+                    </property>
+                    <property name="text">
+                     <string>...</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_4">
+                  <item>
+                   <widget class="QRadioButton" name="radioOverwriteOutputROM">
+                    <property name="text">
+                     <string>Overwrite previously generated ROM</string>
+                    </property>
+                    <property name="checked">
+                     <bool>true</bool>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QRadioButton" name="radioAppendNumberToFilename">
+                    <property name="text">
+                     <string>Append number to file name</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_3">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QGroupBox" name="groupBaseGameSettings">
+             <property name="title">
+              <string>Base Game Settings</string>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_7">
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_9">
+                <item>
+                 <widget class="QPushButton" name="btnUseRandomSettings">
+                  <property name="text">
+                   <string>Use Random Settings</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnUseBasicSettings">
+                  <property name="text">
+                   <string>Use Basic Settings</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QPushButton" name="btnUseOriginalSettings">
+                  <property name="text">
+                   <string>Use Original Settings</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_6">
+                <item>
+                 <widget class="QRadioButton" name="radioAddLuigiGame">
+                  <property name="text">
+                   <string>Add Luigi Game (with SMB2J physics)</string>
+                  </property>
+                  <property name="checked">
+                   <bool>true</bool>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QRadioButton" name="radio2PlayerGame">
+                  <property name="text">
+                   <string>2 Player Game (with SMB1 physics)</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QGridLayout" name="layoutGraphics">
+                <item row="0" column="0">
+                 <layout class="QHBoxLayout" name="layoutCombineGraphics">
+                  <item>
+                   <widget class="QLabel" name="lblGraphics">
+                    <property name="text">
+                     <string>Graphics:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="cbCombineWithOtherGraphicsPacks">
+                    <property name="text">
+                     <string>Combine with Other Graphics Packs</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item row="1" column="1">
+                 <widget class="QComboBox" name="comboPalette">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>110</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Original</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Minimal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Simple</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Basic</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Standard</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Moderate</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Extended</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Excessive</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>+ Extreme</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>+ No Limits</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+                <item row="0" column="1">
+                 <widget class="QLabel" name="lblPalette">
+                  <property name="text">
+                   <string>Palette:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="1" column="0">
+                 <widget class="QComboBox" name="comboGraphics">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Original (by Nintendo)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Original with Fixed Bowser Fire (by Nintendo)</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QGridLayout" name="layoutMarioSprite">
+                <item row="0" column="0">
+                 <widget class="QLabel" name="lblMarioSprite">
+                  <property name="text">
+                   <string>Mario Sprite:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="1" column="0">
+                 <widget class="QComboBox" name="comboMarioSprite">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Random (Only Mario)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Random (Only SMB1)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Graphics Pack Default</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+                <item row="0" column="1">
+                 <widget class="QLabel" name="lblMarioSpritePalette">
+                  <property name="text">
+                   <string>Mario Sprite Palette:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="1" column="1">
+                 <widget class="QComboBox" name="comboMarioSpritePalette">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Preferred" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>Random All</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Random (No Randomly Generated)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Randomly Generated</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Mario Sprite Default</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>SMB1 (Original)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>SMB1 DX</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>SMB2 (SMW)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>SMB3 (Black Overalls)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>SMB3 (Blue Overalls)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Hyper</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>MCB</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QGridLayout" name="layoutMusic">
+                <item row="1" column="0">
+                 <widget class="QComboBox" name="comboMusic">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="MinimumExpanding" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Disable Music</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Original (by Nintendo)</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+                <item row="0" column="1">
+                 <widget class="QLabel" name="lblTone">
+                  <property name="text">
+                   <string>Tone:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item row="1" column="1">
+                 <widget class="QComboBox" name="comboTone">
+                  <property name="sizePolicy">
+                   <sizepolicy hsizetype="Minimum" vsizetype="Fixed">
+                    <horstretch>0</horstretch>
+                    <verstretch>0</verstretch>
+                   </sizepolicy>
+                  </property>
+                  <property name="minimumSize">
+                   <size>
+                    <width>110</width>
+                    <height>0</height>
+                   </size>
+                  </property>
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Original</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>1</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>2</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>3</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>4</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>5</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>6</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>7</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>8</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>9</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>10</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>11</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>12</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>13</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>14</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>15</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>16</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>17</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>18</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>19</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>20</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>21</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+                <item row="0" column="0">
+                 <layout class="QHBoxLayout" name="layoutCombineMusic">
+                  <item>
+                   <widget class="QLabel" name="lblMusic">
+                    <property name="text">
+                     <string>Music:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QCheckBox" name="cbCombineWithOtherMusicPacks">
+                    <property name="text">
+                     <string>Combine with Other Music Packs</string>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="cbRandomEffects">
+                <item>
+                 <widget class="QCheckBox" name="cbRandomSoundEffects">
+                  <property name="text">
+                   <string>Random Sounds</string>
+                  </property>
+                  <property name="tristate">
+                   <bool>false</bool>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QCheckBox" name="cbRandomText">
+                  <property name="text">
+                   <string>Random Text</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QCheckBox" name="cbRandomizeSomeAnimations">
+                  <property name="text">
+                   <string>Randomize Some Animations</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutNames">
+                <item>
+                 <layout class="QHBoxLayout" name="layoutMarioName">
+                  <item>
+                   <widget class="QLabel" name="lblMarioName">
+                    <property name="text">
+                     <string>Mario's Name:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="leMarioName">
+                    <property name="inputMask">
+                     <string>&gt;NNNNN</string>
+                    </property>
+                    <property name="text">
+                     <string>MARIO</string>
+                    </property>
+                    <property name="maxLength">
+                     <number>5</number>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <layout class="QHBoxLayout" name="layoutLuigiName">
+                  <item>
+                   <widget class="QLabel" name="lblLuigiName">
+                    <property name="text">
+                     <string>Luigi's Name:</string>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QLineEdit" name="leLuigiName">
+                    <property name="inputMask">
+                     <string>&gt;NNNNN</string>
+                    </property>
+                    <property name="text">
+                     <string>LUIGI</string>
+                    </property>
+                    <property name="maxLength">
+                     <number>5</number>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+               </layout>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_2">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabDifficulty">
+      <attribute name="title">
+       <string>Difficulty</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_14">
+       <item>
+        <widget class="QScrollArea" name="scrollDifficulty">
+         <property name="widgetResizable">
+          <bool>true</bool>
+         </property>
+         <widget class="QWidget" name="scrollAreaWidgetContents_3">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>721</width>
+            <height>3003</height>
+           </rect>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_3">
+           <item>
+            <widget class="QWidget" name="groupLives" native="true">
+             <property name="autoFillBackground">
+              <bool>false</bool>
+             </property>
+             <property name="styleSheet">
+              <string notr="true">background-color: none;
+</string>
+             </property>
+             <layout class="QVBoxLayout" name="verticalLayout_16">
+              <property name="spacing">
+               <number>7</number>
+              </property>
+              <property name="leftMargin">
+               <number>0</number>
+              </property>
+              <property name="topMargin">
+               <number>0</number>
+              </property>
+              <property name="rightMargin">
+               <number>0</number>
+              </property>
+              <property name="bottomMargin">
+               <number>0</number>
+              </property>
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_7">
+                <item>
+                 <layout class="QHBoxLayout" name="horizontalLayout_11">
+                  <item>
+                   <widget class="QRadioButton" name="radioStartingLives">
+                    <property name="text">
+                     <string>Set Starting Lives</string>
+                    </property>
+                    <property name="checked">
+                     <bool>true</bool>
+                    </property>
+                   </widget>
+                  </item>
+                  <item>
+                   <widget class="QSpinBox" name="sbLives">
+                    <property name="minimum">
+                     <number>1</number>
+                    </property>
+                    <property name="maximum">
+                     <number>99</number>
+                    </property>
+                    <property name="value">
+                     <number>5</number>
+                    </property>
+                   </widget>
+                  </item>
+                 </layout>
+                </item>
+                <item>
+                 <widget class="QCheckBox" name="cbAlwaysRestartFromCurrentWorldAfterGameOver">
+                  <property name="text">
+                   <string>Always Start New Game from Last Played World</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="horizontalLayout_8">
+                <item>
+                 <widget class="QRadioButton" name="radioInfiniteLives">
+                  <property name="text">
+                   <string>Infinite Lives</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QRadioButton" name="radioPermadeath">
+                  <property name="text">
+                   <string>Permadeath</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbGodMode">
+                <property name="toolTip">
+                 <string>Invulnerability, mid-air jumps, unlimited time, and fireballs kill everything on-screen</string>
+                </property>
+                <property name="text">
+                 <string>God Mode</string>
+                </property>
+                <property name="tristate">
+                 <bool>false</bool>
+                </property>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="layoutPowerup">
+             <item>
+              <widget class="QLabel" name="lblPowerup">
+               <property name="text">
+                <string>Powerup:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="comboPowerup">
+               <item>
+                <property name="text">
+                 <string>Random</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Original (Fire Flower)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Bone Caster</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Coin Flinger</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Cutter Flower</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Double Jump Star</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Fire Star</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Hammer Suit</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Luigi's Fire Flower</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Pink Fury</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Poison Bubbles</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Power Wand</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Pyro Spark Wand</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Slime Flower</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Snowballs</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Spinball Flower</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QVBoxLayout" name="layoutDifficulty">
+             <item>
+              <widget class="QLabel" name="lblDifficulty">
+               <property name="text">
+                <string>Level Difficulty:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QComboBox" name="comboDifficulty">
+               <property name="currentIndex">
+                <number>0</number>
+               </property>
+               <item>
+                <property name="text">
+                 <string>Custom (Advanced)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Random</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-----&gt; Very Easy</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-----&gt; Easy</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-----&gt; Normal (Default)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-----&gt; Hard</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-----&gt; Very Hard</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-----&gt; Brutal</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist (Only original behaviors) -&gt; Easy</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist (Only original behaviors) -&gt; Normal</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist (Only original behaviors) -&gt; Hard</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist + Lakitu Throw Arc -&gt; Easy</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist + Lakitu Throw Arc -&gt; Normal</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist + Lakitu Throw Arc -&gt; Hard</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist + Lakitu Throw Arc + European Bloopers -&gt; Easy</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist + Lakitu Throw Arc + European Bloopers -&gt; Normal</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>-&gt; Purist + Lakitu Throw Arc + European Bloopers -&gt; Hard</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Walk in the Park (No enemies)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Just Keep Scrolling (All levels auto scroll)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Riddled with Bullets (Bullet Bills on every level)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Lakitu's Challenge (Lakitus on every level)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Cheep-Cheep Frenzy (Flying Cheep-Cheeps on every level)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Hammer Time (20% enemies are replaced with Hammer Bros.)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Extreme Hammer Time (All enemies are replaced with Hammer Bros.)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Turn up the Heat (20% enemies are replaced with Fire Bros.)</string>
+                </property>
+               </item>
+               <item>
+                <property name="text">
+                 <string>Too Hot to Handle (All enemies are replaced with Fire Bros.)</string>
+                </property>
+               </item>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <spacer name="verticalSpacer_11">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+           <item>
+            <widget class="QWidget" name="layoutCustomDifficultyWidget" native="true">
+             <layout class="QVBoxLayout" name="verticalLayout_9">
+              <item>
+               <layout class="QVBoxLayout" name="verticalLayout_13">
+                <item>
+                 <widget class="QTextBrowser" name="txtExplanation">
+                  <property name="minimumSize">
+                   <size>
+                    <width>0</width>
+                    <height>230</height>
+                   </size>
+                  </property>
+                  <property name="font">
+                   <font>
+                    <pointsize>10</pointsize>
+                   </font>
+                  </property>
+                  <property name="styleSheet">
+                   <string notr="true">background-color: transparent;</string>
+                  </property>
+                  <property name="html">
+                   <string>&lt;!DOCTYPE HTML PUBLIC &quot;-//W3C//DTD HTML 4.0//EN&quot; &quot;http://www.w3.org/TR/REC-html40/strict.dtd&quot;&gt;
+&lt;html&gt;&lt;head&gt;&lt;meta name=&quot;qrichtext&quot; content=&quot;1&quot; /&gt;&lt;meta charset=&quot;utf-8&quot; /&gt;&lt;style type=&quot;text/css&quot;&gt;
+p, li { white-space: pre-wrap; }
+hr { height: 1px; border-width: 0; }
+li.unchecked::marker { content: &quot;\2610&quot;; }
+li.checked::marker { content: &quot;\2612&quot;; }
+&lt;/style&gt;&lt;/head&gt;&lt;body style=&quot; font-family:'Open Sans'; font-size:10pt; font-weight:400; font-style:normal;&quot;&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;How Difficulty Scaling Works:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;Each level has a difficulty rating from 1-10 where 1 is the easiest (beginning of the game) and 10 is the hardest (end of the game). The settings below will be enabled once the generator reaches the specified difficulty rating.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2';&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;Examples:&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;A value of 1 will be enabled for the entire game.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;A value of 2 will be enabled 10% into the game.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;A value of 6 will be enabled half way through the game.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;A value of 10 will be enabled 90% into the game.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;A value of 11 will never be enabled for the entire game.&lt;/span&gt;&lt;/p&gt;
+&lt;p style=&quot;-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'MS Shell Dlg 2';&quot;&gt;&lt;br /&gt;&lt;/p&gt;
+&lt;p style=&quot; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;&quot;&gt;&lt;span style=&quot; font-family:'MS Shell Dlg 2';&quot;&gt;Note: Many of these settings will only be used when generating new levels.&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutAutoScroll">
+                <item>
+                 <widget class="QLabel" name="lblAutoScroll">
+                  <property name="text">
+                   <string>Auto Scroll:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbAutoScroll">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutAutoScrollWithFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblAutoScrollWithFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Auto Scroll + Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbAutoScrollWithFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBulletTime">
+                <item>
+                 <widget class="QLabel" name="lblBulletTime">
+                  <property name="toolTip">
+                   <string>Replaces most vertical blocks with Bullet Bill Cannons</string>
+                  </property>
+                  <property name="text">
+                   <string>Bullet Time:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbBulletTime">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBuzzyBeetleReplaceLoneGoombas">
+                <item>
+                 <widget class="QLabel" name="lblBuzzyBeetleReplaceLoneGoombas">
+                  <property name="toolTip">
+                   <string>Replaces most vertical blocks with Bullet Bill Cannons</string>
+                  </property>
+                  <property name="text">
+                   <string>Buzzy Beetles replace lone Goombas:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbBuzzyBeetleReplaceLoneGoombas">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutHammerTime">
+                <item>
+                 <widget class="QLabel" name="lblHammerTime">
+                  <property name="toolTip">
+                   <string>Replaces some enemies with Hammer Bros.</string>
+                  </property>
+                  <property name="text">
+                   <string>Hammer Time:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbHammerTime">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutWalkingHammerBros">
+                <item>
+                 <widget class="QLabel" name="lblWalkingHammerBros">
+                  <property name="text">
+                   <string>Walking Hammer Bros.</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbWalkingHammerBros">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBridgeFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblBridgeFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Bridge Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbBridgeFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBridgeLakitus">
+                <item>
+                 <widget class="QLabel" name="lblBridgeLakitus">
+                  <property name="text">
+                   <string>Bridge Lakitus:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbBridgeLakitus">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBridgeOffscreenBulletBills">
+                <item>
+                 <widget class="QLabel" name="lblBridgeOffscreenBulletBills">
+                  <property name="text">
+                   <string>Bridge Off-screen Bullet Bills:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbBridgeOffscreenBulletBills">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutCastleFireBars">
+                <item>
+                 <widget class="QLabel" name="lblCastleFireBars">
+                  <property name="text">
+                   <string>Castle Fire Bars:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbCastleFireBars">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutCastleFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblCastleFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Castle Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbCastleFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutCastleLakitus">
+                <item>
+                 <widget class="QLabel" name="lblCastleLakitus">
+                  <property name="text">
+                   <string>Castle Lakitus:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbCastleLakitus">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutCastleOffscreenBulletBills">
+                <item>
+                 <widget class="QLabel" name="lblCastleOffscreenBulletBills">
+                  <property name="text">
+                   <string>Castle Off-screen Bullet Bills:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbCastleOffscreenBulletBills">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutIslandFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblIslandFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Island Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbIslandFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutIslandLakitus">
+                <item>
+                 <widget class="QLabel" name="lblIslandLakitus">
+                  <property name="text">
+                   <string>Island Lakitus:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbIslandLakitus">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutIslandOffscreenBulletBills">
+                <item>
+                 <widget class="QLabel" name="lblIslandOffscreenBulletBills">
+                  <property name="text">
+                   <string>Island Off-screen Bullet Bills:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbIslandOffscreenBulletBills">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutStandardOverworldFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblStandardOverworldFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Standard Overworld Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbStandardOverworldFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutlblStandardOverworldLakitus">
+                <item>
+                 <widget class="QLabel" name="lblStandardOverworldLakitus">
+                  <property name="text">
+                   <string>Standard Overworld Lakitus:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbStandardOverworldLakitus">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutStandardOverworldOffscreenBulletBills">
+                <item>
+                 <widget class="QLabel" name="lblStandardOverworldOffscreenBulletBills">
+                  <property name="text">
+                   <string>Standard Overworld Off-screen Bullet Bills:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbStandardOverworldOffscreenBulletBills">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUndergroundFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblUndergroundFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Underground Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUndergroundFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUndergroundLakitus">
+                <item>
+                 <widget class="QLabel" name="lblUndergroundLakitus">
+                  <property name="text">
+                   <string>Underground Lakitus:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUndergroundLakitus">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUndergroundOffscreenBulletBills">
+                <item>
+                 <widget class="QLabel" name="lblUndergroundOffscreenBulletBills">
+                  <property name="text">
+                   <string>Underground Off-screen Bullet Bills:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUndergroundOffscreenBulletBills">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUnderwaterBloopers">
+                <item>
+                 <widget class="QLabel" name="lblUnderwaterBloopers">
+                  <property name="toolTip">
+                   <string>Replaces most vertical blocks with Bullet Bill Cannons</string>
+                  </property>
+                  <property name="text">
+                   <string>Underwater Bloopers:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUnderwaterBloopers">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUnderwaterFlyingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblUnderwaterFlyingCheepCheeps">
+                  <property name="text">
+                   <string>Underwater Flying Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUnderwaterFlyingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUnderwaterHammerBros">
+                <item>
+                 <widget class="QLabel" name="lblUnderwaterHammerBros">
+                  <property name="text">
+                   <string>Underwater Hammer Bros:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUnderwaterHammerBros">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUnderwaterLakitus">
+                <item>
+                 <widget class="QLabel" name="lblUnderwaterLakitus">
+                  <property name="text">
+                   <string>Underwater Lakitus:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUnderwaterLakitus">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutUnderwaterSwimmingCheepCheeps">
+                <item>
+                 <widget class="QLabel" name="lblUnderwaterSwimmingCheepCheeps">
+                  <property name="text">
+                   <string>Underwater Swimming Cheep-Cheeps:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbUnderwaterSwimmingCheepCheeps">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMinimumEnemyDistance">
+                <item>
+                 <widget class="QLabel" name="lblMinimumEnemyDistance">
+                  <property name="text">
+                   <string>Minimum Enemy Distance:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMinimumEnemyDistance">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                  <property name="value">
+                   <number>1</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMinimumUnderwaterEnemyDistance">
+                <item>
+                 <widget class="QLabel" name="lblMinimumUnderwaterEnemyDistance">
+                  <property name="text">
+                   <string>Minimum Underwater Enemy Distance:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMinimumUnderwaterEnemyDistance">
+                  <property name="minimum">
+                   <number>1</number>
+                  </property>
+                  <property name="maximum">
+                   <number>11</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxOneUps">
+                <item>
+                 <widget class="QLabel" name="lblMaxOneUps">
+                  <property name="text">
+                   <string>Maximum 1-Ups:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMaxOneUps">
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>5</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxTenCoinBlocks">
+                <item>
+                 <widget class="QLabel" name="lblMaxTenCoinBlocks">
+                  <property name="text">
+                   <string>Maximum 10 Coin Blocks:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMaxTenCoinBlocks">
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>5</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxBrickBlockPowerups">
+                <item>
+                 <widget class="QLabel" name="lblMaxBrickBlockPowerups">
+                  <property name="text">
+                   <string>Maximum Brick Block Powerups:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMaxBrickBlockPowerups">
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>5</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxQuestionBlockPowerups">
+                <item>
+                 <widget class="QLabel" name="lblMaxQuestionBlockPowerups">
+                  <property name="text">
+                   <string>Maximum Question Block Powerups:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMaxQuestionBlockPowerups">
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>5</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxStarmen">
+                <item>
+                 <widget class="QLabel" name="lblMaxStarmen">
+                  <property name="text">
+                   <string>Maximum Starmen:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbMaxStarmen">
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>5</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutAutoScrollChancePerLevel">
+                <item>
+                 <widget class="QLabel" name="lblAutoScrollChancePerLevel">
+                  <property name="text">
+                   <string>Auto Scroll Chance Per Level:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbAutoScrollChancePerLevel">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutHammerTimeIntensity">
+                <item>
+                 <widget class="QLabel" name="lblHammerTimeIntensity">
+                  <property name="toolTip">
+                   <string/>
+                  </property>
+                  <property name="text">
+                   <string>Hammer Time Intensity:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbHammerTimeIntensity">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutLakituSpawnChancePerLevel">
+                <item>
+                 <widget class="QLabel" name="lblLakituSpawnChancePerLevel">
+                  <property name="text">
+                   <string>Lakitu Spawn Chance Per Level:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbLakituSpawnChancePerLevel">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutOneUpSpawnChance">
+                <item>
+                 <widget class="QLabel" name="lblOneUpSpawnChance">
+                  <property name="text">
+                   <string>1-Up Spawn Chance:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbOneUpSpawnChance">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutTenCoinBlockSpawnChance">
+                <item>
+                 <widget class="QLabel" name="lblTenCoinBlockSpawnChance">
+                  <property name="text">
+                   <string>10 Coin Block Spawn Chance:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbTenCoinBlockSpawnChance">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBrickBlockPowerupSpawnChance">
+                <item>
+                 <widget class="QLabel" name="lblBrickBlockPowerupSpawnChance">
+                  <property name="text">
+                   <string>Brick Block Powerup Spawn Chance:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbBrickBlockPowerupSpawnChance">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutStarmanSpawnChance">
+                <item>
+                 <widget class="QLabel" name="lblStarmanSpawnChance">
+                  <property name="text">
+                   <string>Starman Spawn Chance:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QSpinBox" name="sbStarmanSpawnChance">
+                  <property name="suffix">
+                   <string>%</string>
+                  </property>
+                  <property name="minimum">
+                   <number>0</number>
+                  </property>
+                  <property name="maximum">
+                   <number>100</number>
+                  </property>
+                  <property name="value">
+                   <number>0</number>
+                  </property>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBasicEnemySpeed">
+                <item>
+                 <widget class="QLabel" name="lblBasicEnemySpeed">
+                  <property name="text">
+                   <string>Basic Enemy Speed:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboBasicEnemySpeed">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Slow</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Slow</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Fast</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Fast</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Speedy</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Ludicrous Speed!</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBowserFlameFrequency">
+                <item>
+                 <widget class="QLabel" name="lblBowserFlameFrequency">
+                  <property name="text">
+                   <string>Bowser Flame Frequency:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboBowserFlameFrequency">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Infrequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Frequent</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBulletBillFiringRate">
+                <item>
+                 <widget class="QLabel" name="lblBulletBillFiringRate">
+                  <property name="text">
+                   <string>Bullet Bill Firing Rate:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboBulletBillFiringRate">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Infrequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Infrequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Frequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Frequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Rapid Fire</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Ludicrous Speed!</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutBulletBillSpeed">
+                <item>
+                 <widget class="QLabel" name="lblBulletBillSpeed">
+                  <property name="text">
+                   <string>Bullet Bill Speed:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboBulletBillSpeed">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Slow</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Fast</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Speedy</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Ludicrous Speed!</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutLeapingParatroopaSpeed">
+                <item>
+                 <widget class="QLabel" name="lblLeapingParatroopaSpeed">
+                  <property name="text">
+                   <string>Leaping Paratroopa Speed:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboLeapingParatroopaSpeed">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Slow</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Fast</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutEnemyRevivalSpeed">
+                <item>
+                 <widget class="QLabel" name="lblEnemyRevivalSpeed">
+                  <property name="text">
+                   <string>Enemy Revival Speed:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboEnemyRevivalSpeed">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Delayed</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Goombas Respawn</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Goombas Respawn + Quick</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutFireBarLength">
+                <item>
+                 <widget class="QLabel" name="lblFireBarLength">
+                  <property name="text">
+                   <string>Fire Bar Length:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboFireBarLength">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutLongFireBarLength">
+                <item>
+                 <widget class="QLabel" name="lblLongFireBarLength">
+                  <property name="text">
+                   <string>Long Fire Bar Length:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboLongFireBarLength">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Slightly Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutFlyingCheepCheepJumpHeight">
+                <item>
+                 <widget class="QLabel" name="lblFlyingCheepCheepJumpHeight">
+                  <property name="text">
+                   <string>Flying Cheep-Cheep Jump Height:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboFlyingCheepCheepJumpHeight">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Low</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutHammerBrosThrowRate">
+                <item>
+                 <widget class="QLabel" name="lblHammerBrosThrowRate">
+                  <property name="text">
+                   <string>Hammer Bros. Throw Rate:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboHammerBrosThrowRate">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Extremely Infrequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Infrequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Infrequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Frequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Frequent</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Rapid Fire</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Ludicrous Speed!</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutLakituRespawnSpeed">
+                <item>
+                 <widget class="QLabel" name="lblLakituRespawnSpeed">
+                  <property name="text">
+                   <string>Lakitu Respawn Speed:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboLakituRespawnSpeed">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>No Respawn</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Delayed</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Quick</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Quick</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>ASAP</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutSurfingLiftSpeed">
+                <item>
+                 <widget class="QLabel" name="lblSurfingLiftSpeed">
+                  <property name="text">
+                   <string>Surfing Lift Speed:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboSurfingLiftSpeed">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Slow</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Slow</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Fast</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Fast</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Ludicrous Speed!</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutPiranhaPlantType">
+                <item>
+                 <widget class="QLabel" name="lblPiranhaPlantType">
+                  <property name="text">
+                   <string>Piranha Plant Type:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboPiranhaPlantType">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Green</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Red</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Black</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxNumberOfPiranhaPlants">
+                <item>
+                 <widget class="QLabel" name="lblMaxNumberOfPiranhaPlants">
+                  <property name="text">
+                   <string>Maximum Number of Piranha Plants:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboMaxNumberOfPiranhaPlants">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>1</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>2</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>3</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>4</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>5 (Normal)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>6</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutSpawnerPriority">
+                <item>
+                 <widget class="QLabel" name="lblSpawnerPriority">
+                  <property name="text">
+                   <string>Spawner Priority:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboSpawnerPriority">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Lakitus &gt; Flying Cheep-Cheeps &gt; Bullet Bills</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Flying Cheep-Cheeps &gt; Lakitus &gt; Bullet Bills</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutSecondaryMushroom">
+                <item>
+                 <widget class="QLabel" name="lblSecondaryMushroom">
+                  <property name="text">
+                   <string>Secondary Mushroom:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboSecondaryMushroom">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>1-Up Mushroom (Original)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Poison Mushroom</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutSpinyEggBehavior">
+                <item>
+                 <widget class="QLabel" name="lblSpinyEggBehavior">
+                  <property name="text">
+                   <string>Spiny Egg Behavior:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboSpinyEggBehavior">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Random (No Bounce)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Random Easy (No Bounce or Chase)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Bounce</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Chase Mario</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Do Not Break</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Explode Into Flames</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>No Eggs</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutReplaceCastleLoops">
+                <item>
+                 <widget class="QLabel" name="lblReplaceCastleLoops">
+                  <property name="text">
+                   <string>Complimentary Hack:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboReplaceCastleLoops">
+                  <item>
+                   <property name="text">
+                    <string>Random (No Start with Fire Flower)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Random Normal (Auto Scroll, Fire Bros.)</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>None</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Auto Scroll</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Fire Bros.</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Top of Flagpole Gives 1-UP</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Swimming Mushroom</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Start with Fire Flower</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Start with Fire Flower + Flagpole 1-UP</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <layout class="QHBoxLayout" name="layoutMaxLevelLength">
+                <item>
+                 <widget class="QLabel" name="lblMaxLevelLength">
+                  <property name="text">
+                   <string>Max Level Length:</string>
+                  </property>
+                 </widget>
+                </item>
+                <item>
+                 <widget class="QComboBox" name="comboMaxLevelLength">
+                  <item>
+                   <property name="text">
+                    <string>Random</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>As Short as Possible</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Short</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Normal</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Long</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>Very Long</string>
+                   </property>
+                  </item>
+                  <item>
+                   <property name="text">
+                    <string>As Long as Possible</string>
+                   </property>
+                  </item>
+                 </widget>
+                </item>
+               </layout>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbSpeedyObjectsAndEnemies">
+                <property name="text">
+                 <string>Speedy objects and enemies</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbLakituThrowArc">
+                <property name="text">
+                 <string>Fix Lakitu throw arc</string>
+                </property>
+                <property name="tristate">
+                 <bool>false</bool>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbHammerBrosNeverJump">
+                <property name="text">
+                 <string>Hammer Bros. never jump</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbEuropeanBlooperSwimHeight">
+                <property name="text">
+                 <string>European Blooper swim height</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbFireBowserThrowsALudicrousAmountOfFireballs">
+                <property name="text">
+                 <string>Fire Bowser throws a ludicrous amount of fireballs</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbDisableAllOtherEnemiesWhenALakituSpawns">
+                <property name="text">
+                 <string>Disable all other enemies when a Lakitu spawns</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbDisableAllOtherEnemiesWhenFlyingCheepCheepsSpawn">
+                <property name="text">
+                 <string>Disable all other enemies when flying Cheep-Cheeps spawn</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbPiranhaPlantsOnFirstLevel">
+                <property name="text">
+                 <string>Piranha plants on first level</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbPreventTheFirstLevelFromBeingUnderwater">
+                <property name="text">
+                 <string>Prevent the first level from being underwater</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbPreventHammerTimeFromSpawningTwoHammerBrosInARow">
+                <property name="text">
+                 <string>Prevent Hammer Time from spawning two Hammer Bros. in a row</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbRevertToSuperMario">
+                <property name="toolTip">
+                 <string/>
+                </property>
+                <property name="text">
+                 <string>Revert to Super Mario after taking damage</string>
+                </property>
+                <property name="tristate">
+                 <bool>false</bool>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbUnlimitedTime">
+                <property name="text">
+                 <string>Unlimited Time</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbNoEnemies">
+                <property name="text">
+                 <string>No enemies</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbAllowHammerBrosWhenRandomizingEnemiesInLevelScripts">
+                <property name="text">
+                 <string>Allow Hammer Bros. when chaotically swapping enemies in level packs</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbAllowHammerBrosGroupsWhenRandomizingEnemiesInLevelScripts">
+                <property name="text">
+                 <string>Allow Hammer Bros. groups when chaotically swapping enemies in level packs</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbAllowLakitusWhenRandomizingEnemiesInLevelScripts">
+                <property name="text">
+                 <string>Allow Lakitus when chaotically swapping enemies in level packs</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbAllowBulletBillAndCheepCheepSpawnersWhenRandomizingEnemiesInLevelScripts">
+                <property name="text">
+                 <string>Allow Bullet Bill and Cheep-Cheep spawners when chaotically swapping enemies in level packs</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <spacer name="verticalSpacer_28">
+                <property name="orientation">
+                 <enum>Qt::Vertical</enum>
+                </property>
+                <property name="sizeHint" stdset="0">
+                 <size>
+                  <width>20</width>
+                  <height>40</height>
+                 </size>
+                </property>
+               </spacer>
+              </item>
+             </layout>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <widget class="QWidget" name="tabLevelGenerator">
+      <attribute name="title">
+       <string>Level Generator</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_12">
+       <item>
+        <widget class="QScrollArea" name="scrollLevelGenerator">
+         <property name="widgetResizable">
+          <bool>true</bool>
+         </property>
+         <widget class="QWidget" name="scrollAreaWidgetContents_5">
+          <property name="geometry">
+           <rect>
+            <x>0</x>
+            <y>0</y>
+            <width>721</width>
+            <height>1072</height>
+           </rect>
+          </property>
+          <layout class="QVBoxLayout" name="verticalLayout_4">
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_5">
+             <item>
+              <widget class="QLabel" name="lblRandomSeed">
+               <property name="text">
+                <string>Random Seed:</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QLineEdit" name="leRandomSeed">
+               <property name="text">
+                <string/>
+               </property>
+               <property name="alignment">
+                <set>Qt::AlignRight|Qt::AlignTrailing|Qt::AlignVCenter</set>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="btnNewRandomSeed">
+               <property name="minimumSize">
+                <size>
+                 <width>150</width>
+                 <height>0</height>
+                </size>
+               </property>
+               <property name="text">
+                <string>Get Seed from Clock</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <layout class="QHBoxLayout" name="horizontalLayout_3">
+             <item>
+              <widget class="QRadioButton" name="radioGenerateNewLevels">
+               <property name="text">
+                <string>Generate New Levels</string>
+               </property>
+               <property name="checked">
+                <bool>true</bool>
+               </property>
+               <property name="autoExclusive">
+                <bool>true</bool>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QRadioButton" name="radioUseLevelScripts">
+               <property name="text">
+                <string>Create Second Quest</string>
+               </property>
+              </widget>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QWidget" name="layoutLevelScriptsWidget" native="true">
+             <layout class="QVBoxLayout" name="layoutLevelScripts">
+              <item>
+               <widget class="QLabel" name="lblLevelScripts">
+                <property name="text">
+                 <string>Level Pack:</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QComboBox" name="comboLevelScripts"/>
+              </item>
+              <item>
+               <widget class="QPushButton" name="btnClearAllRandomLevelScripts">
+                <property name="text">
+                 <string>Clear All Previously Generated Random Level Packs</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="groupLevelScriptSettings">
+                <property name="title">
+                 <string>Second Quest Settings</string>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_11">
+                 <item>
+                  <widget class="QCheckBox" name="cbRedistributePowerups">
+                   <property name="text">
+                    <string>Redistribute Powerups</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QCheckBox" name="cbRandomizeWarpZones">
+                   <property name="text">
+                    <string>Randomize Warp Zones</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QVBoxLayout" name="layoutLevelScriptEnemies">
+                   <item>
+                    <widget class="QLabel" name="lblLevelScriptEnemies">
+                     <property name="text">
+                      <string>Enemies:</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QComboBox" name="comboLevelScriptEnemies">
+                     <item>
+                      <property name="text">
+                       <string>Random</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Original</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Redistributed</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Chaotic Swap</string>
+                      </property>
+                     </item>
+                     <item>
+                      <property name="text">
+                       <string>Redistributed + Chaotic Swap</string>
+                      </property>
+                     </item>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <widget class="QWidget" name="layoutGenerateNewLevelsWidget" native="true">
+             <layout class="QVBoxLayout" name="verticalLayout_15">
+              <item>
+               <widget class="QCheckBox" name="cbRandomNumWorlds">
+                <property name="text">
+                 <string>Random Number of Worlds (20 levels max)</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QWidget" name="layoutNumWorldsWidget" native="true">
+                <layout class="QVBoxLayout" name="layoutLevelNumberSettings">
+                 <item>
+                  <layout class="QHBoxLayout" name="layoutNumWorlds">
+                   <item>
+                    <widget class="QLabel" name="lblNumWorlds">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="text">
+                      <string>Number of Worlds:</string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QSpinBox" name="sbNumWorlds">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="minimum">
+                      <number>1</number>
+                     </property>
+                     <property name="maximum">
+                      <number>8</number>
+                     </property>
+                     <property name="value">
+                      <number>5</number>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="layoutNumLevelsPerWorld">
+                   <item>
+                    <widget class="QLabel" name="lblNumLevelsPerWorld">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="text">
+                      <string>Number of Levels per World: </string>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QSpinBox" name="sbNumLevelsPerWorld">
+                     <property name="enabled">
+                      <bool>true</bool>
+                     </property>
+                     <property name="minimum">
+                      <number>1</number>
+                     </property>
+                     <property name="maximum">
+                      <number>8</number>
+                     </property>
+                     <property name="value">
+                      <number>4</number>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+              <item>
+               <widget class="QCheckBox" name="cbNoAutoScrollingLevels">
+                <property name="text">
+                 <string>No Auto Scrolling Levels</string>
+                </property>
+               </widget>
+              </item>
+              <item>
+               <widget class="QGroupBox" name="groupLevelDistribution">
+                <property name="title">
+                 <string>Level Distribution</string>
+                </property>
+                <layout class="QVBoxLayout" name="verticalLayout_17">
+                 <item>
+                  <widget class="QPushButton" name="btnUseDefaultSettingsLevelDistribution">
+                   <property name="text">
+                    <string>Use Default Settings</string>
+                   </property>
+                  </widget>
+                 </item>
+                 <item>
+                  <layout class="QHBoxLayout" name="horizontalLayout_2">
+                   <item>
+                    <widget class="QRadioButton" name="radioStandardLevelDistribution">
+                     <property name="text">
+                      <string>Standard (Recommended)</string>
+                     </property>
+                     <property name="checked">
+                      <bool>true</bool>
+                     </property>
+                    </widget>
+                   </item>
+                   <item>
+                    <widget class="QRadioButton" name="radioRandomLevelDistribution">
+                     <property name="text">
+                      <string>Random</string>
+                     </property>
+                    </widget>
+                   </item>
+                  </layout>
+                 </item>
+                 <item>
+                  <widget class="QWidget" name="uniformLevelDistributionWidget" native="true">
+                   <layout class="QVBoxLayout" name="uniformLayoutWidget">
+                    <item>
+                     <layout class="QVBoxLayout" name="layoutStandardOverworldLevels">
+                      <item>
+                       <widget class="QLabel" name="lblStandardOverworld">
+                        <property name="text">
+                         <string>Standard Overworld Levels:</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QComboBox" name="comboStandardOverworld"/>
+                      </item>
+                     </layout>
+                    </item>
+                    <item>
+                     <layout class="QVBoxLayout" name="layoutUndergroundLevels">
+                      <item>
+                       <widget class="QLabel" name="lblUnderground">
+                        <property name="text">
+                         <string>Underground Levels:</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QComboBox" name="comboUnderground"/>
+                      </item>
+                     </layout>
+                    </item>
+                    <item>
+                     <layout class="QVBoxLayout" name="layoutUnderwaterLevels">
+                      <item>
+                       <widget class="QLabel" name="lblUnderwater">
+                        <property name="text">
+                         <string>Underwater Levels:</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QComboBox" name="comboUnderwater"/>
+                      </item>
+                     </layout>
+                    </item>
+                    <item>
+                     <layout class="QVBoxLayout" name="layoutBridgeLevels">
+                      <item>
+                       <widget class="QLabel" name="lblBridge">
+                        <property name="text">
+                         <string>Bridge Levels:</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QComboBox" name="comboBridge"/>
+                      </item>
+                     </layout>
+                    </item>
+                    <item>
+                     <layout class="QVBoxLayout" name="layoutIslandLevels">
+                      <item>
+                       <widget class="QLabel" name="lblIsland">
+                        <property name="text">
+                         <string>Island Levels:</string>
+                        </property>
+                       </widget>
+                      </item>
+                      <item>
+                       <widget class="QComboBox" name="comboIsland"/>
+                      </item>
+                     </layout>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                 <item>
+                  <widget class="QWidget" name="randomLevelDistributionWidget" native="true">
+                   <layout class="QVBoxLayout" name="randomLevelDistributionLayout">
+                    <item>
+                     <widget class="QCheckBox" name="cbIncludeStandardOverworldLevels">
+                      <property name="text">
+                       <string>Standard Overworld Levels</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QCheckBox" name="cbIncludeUndergroundLevels">
+                      <property name="text">
+                       <string>Underground Levels</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QCheckBox" name="cbIncludeUnderwaterLevels">
+                      <property name="text">
+                       <string>Underwater Levels</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QCheckBox" name="cbIncludeBridgeLevels">
+                      <property name="text">
+                       <string>Bridge Levels</string>
+                      </property>
+                     </widget>
+                    </item>
+                    <item>
+                     <widget class="QCheckBox" name="cbIncludeIslandLevels">
+                      <property name="text">
+                       <string>Island Levels</string>
+                      </property>
+                     </widget>
+                    </item>
+                   </layout>
+                  </widget>
+                 </item>
+                </layout>
+               </widget>
+              </item>
+             </layout>
+            </widget>
+           </item>
+           <item>
+            <spacer name="verticalSpacer">
+             <property name="orientation">
+              <enum>Qt::Vertical</enum>
+             </property>
+             <property name="sizeHint" stdset="0">
+              <size>
+               <width>20</width>
+               <height>40</height>
+              </size>
+             </property>
+            </spacer>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+   <item>
+    <widget class="QDialogButtonBox" name="buttonBox">
+     <property name="orientation">
+      <enum>Qt::Horizontal</enum>
+     </property>
+     <property name="standardButtons">
+      <set>QDialogButtonBox::Cancel|QDialogButtonBox::Ok</set>
+     </property>
+     <property name="centerButtons">
+      <bool>true</bool>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>accepted()</signal>
+   <receiver>Configure_Settings_Form</receiver>
+   <slot>accept()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>248</x>
+     <y>254</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>157</x>
+     <y>274</y>
+    </hint>
+   </hints>
+  </connection>
+  <connection>
+   <sender>buttonBox</sender>
+   <signal>rejected()</signal>
+   <receiver>Configure_Settings_Form</receiver>
+   <slot>reject()</slot>
+   <hints>
+    <hint type="sourcelabel">
+     <x>316</x>
+     <y>260</y>
+    </hint>
+    <hint type="destinationlabel">
+     <x>286</x>
+     <y>274</y>
+    </hint>
+   </hints>
+  </connection>
+ </connections>
+</ui>
