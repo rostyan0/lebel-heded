@@ -26,6 +26,11 @@ Random Level Generator and Level Script Compiler for Super Mario Bros. 1 on the 
  
  If you have any questions about Level-Headed, feel free to contact me at coolcord24@tutanota.com
 
+## WebAssembly
+
+A buildable WebAssembly and browser UI scaffold is available in [`WebAssembly/`](WebAssembly/README.md).
+It does not yet include the randomizer core and will not produce an output ROM.
+
  ## FAQ
 
  **Q: What's going to be in the next update?**
