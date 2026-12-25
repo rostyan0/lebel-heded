@@ -63,6 +63,13 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
     Qt6::Network
 )
 
+if(ANDROID)
+    set_target_properties(${PROJECT_NAME} PROPERTIES
+        QT_ANDROID_MIN_SDK_VERSION 21
+        QT_ANDROID_TARGET_SDK_VERSION 31
+    )
+endif()
+
 qt_finalize_executable(${PROJECT_NAME})
 
 include(GNUInstallDirs)
