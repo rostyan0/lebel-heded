@@ -24,12 +24,11 @@ jobs:
           java-version: '17'
 
       - name: Install Qt 5.15.2 for Android
-        uses: jurplel/install-qt-action@v4
-        with:
-          version: '5.15.2'
-          target: 'android'
-          arch: 'android_arm64_v8a'
-          install-deps: 'true'
+        run: |
+          pip install aqtinstall
+          aqt install-qt linux android 5.15.2 android_arm64_v8a -O $GITHUB_WORKSPACE/Qt
+          echo "$GITHUB_WORKSPACE/Qt/5.15.2/android/bin" >> $GITHUB_PATH
+          echo "Qt5_DIR=$GITHUB_WORKSPACE/Qt/5.15.2/android" >> $GITHUB_ENV
 
       - name: Install Android NDK 21 & SDK Build Tools
         run: |
